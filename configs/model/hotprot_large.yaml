@@ -1,0 +1,7 @@
+model:
+  init_args:
+    backbone:
+      class_path: hotprot.models.hotprot.HotProtModel
+      init_args:
+        sampling_path_depth: 8
+        dropout_p: 0.1

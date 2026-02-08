@@ -1,0 +1,7 @@
+model:
+  class_path: hotprot.systems.SeqToProfileSystem
+  init_args:
+    task_cfg:
+      lr: 0.0005
+      use_prior: true
+      reg_loss_weight: 500

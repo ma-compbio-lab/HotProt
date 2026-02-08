@@ -1,0 +1,6 @@
+model:
+  init_args:
+    backbone:
+      class_path: hotprot.models.bpnet.BPNet
+      init_args:
+        num_conv_blocks: 9

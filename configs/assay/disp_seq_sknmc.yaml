@@ -1,0 +1,22 @@
+data:
+  init_args:
+    data_cfg:
+      cell_type: SKNMC
+      split_dir: data/metadata/splits/${data.init_args.data_cfg.cell_type}
+      context_len: 20000
+      held_out_chrs: [chr1, chr8, chr21]
+      train_ratio: 0.8
+      bed_path: data/disp_seq/SKNMC_wt_150bp_bisox_peak_in_both_reps_rename.bed
+      bed_columns: [chr, start, end, name, score, strand, signal, pvalue, qvalue]
+      profile_paths:
+        - data/disp_seq/GSM5736444_SKNMC_bisox_rep1.bw
+        - data/disp_seq/GSM5736445_SKNMC_bisox_rep2.bw
+      control_paths:
+        - data/disp_seq/GSM5736448_SKNMC_Input_rep1.bw
+        - data/disp_seq/GSM5736449_SKNMC_Input_rep2.bw
+      atac_paths:
+        - data/disp_seq/GSM5736388_SKNMC_ATAC.bw
+      use_control: true
+      use_atac: false
+      jitter_max: 1000
+      reverse_complement_p: 0.2

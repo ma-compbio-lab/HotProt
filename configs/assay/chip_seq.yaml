@@ -1,0 +1,18 @@
+data:
+  init_args:
+    data_cfg:
+      cell_type: HepG2
+      split_dir: data/metadata/splits/${data.init_args.data_cfg.cell_type}
+      context_len: 1000
+      held_out_chrs: [chr1, chr8, chr21]
+      train_ratio: 0.8
+      bed_path: unknown
+      bed_columns: [chr, start, end, name, score, strand, signal, pvalue, qvalue]
+      profile_paths:
+        - unknown
+      control_paths: null
+      atac_paths: null
+      use_control: false
+      use_atac: false
+      jitter_max: 100
+      reverse_complement_p: 0.2

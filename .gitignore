@@ -1,0 +1,156 @@
+# =========================
+# OS & Editor cruft
+# =========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+.fseventsd
+.DocumentRevisions-V100
+# "resource forks" & archive junk
+._*
+__MACOSX/
+
+# Linux
+.nfs*
+
+# Common editor/backup/swap files
+*~
+*.swp
+*.swo
+*.swm
+*.kate-swp
+*.orig
+*.rej
+
+# =========================
+# IDEs
+# =========================
+# PyCharm / IntelliJ
+.idea/
+*.iml
+out/
+
+# (Optional, common)
+.vscode/
+.history/
+
+# =========================
+# Python
+# =========================
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Packaging / build artifacts
+.Python
+build/
+dist/
+wheels/
+pip-wheel-metadata/
+*.egg-info/
+.eggs/
+*.egg
+pip-log.txt
+
+# Linters / type checkers / test caches
+.mypy_cache/
+.pytype/
+.pyre/
+.ruff_cache/
+.pytest_cache/
+.tox/
+.nox/
+.hypothesis/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+.cache/coverage
+
+# =========================
+# Notebooks
+# =========================
+.ipynb_checkpoints/
+!notebooks/.gitkeep
+!notebooks/README.md
+
+# =========================
+# Data & datasets
+# =========================
+# Ignore raw datasets under top-level ./data
+/data/
+!data/.gitkeep
+!data/README.md
+
+# =========================
+# Configs
+# =========================
+# Track shared YAML configs under ./config by default,
+# but ignore private/local overrides and secrets patterns.
+configs/**/local/
+configs/**/private/
+configs/**/*secret*.yml
+configs/**/*secret*.yaml
+configs/**/*local*.yml
+configs/**/*local*.yaml
+# Ensure the directory itself is kept and shared configs are tracked:
+!configs/
+!configs/**/*.yml
+!configs/**/*.yaml
+!configs/**/README.md
+!configs/**/.gitkeep
+
+# =========================
+# PyTorch / Lightning / Training artifacts
+# =========================
+# Lightning default logs & checkpoints
+lightning_logs/
+tb_logs/
+*.ckpt
+
+# Common training run outputs
+*.pt
+*.pth
+
+# Hydra
+.hydra/
+
+# =========================
+# Logs, temp, caches
+# =========================
+logs/
+*.log
+*.tmp
+tmp/
+!tmp/.gitkeep
+!tmp/README.md
+
+# Generic caches
+.cache/
+**/.cache/
+
+# =========================
+# Local environment & secrets
+# =========================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.pub
+id_rsa
+id_rsa.*
+ssh_config

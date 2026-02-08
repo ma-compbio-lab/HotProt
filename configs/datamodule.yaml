@@ -1,0 +1,7 @@
+data:
+  class_path: hotprot.data.datamodules.SeqDataModule
+  init_args:
+    data_cfg:
+      batch_size: 32
+      num_workers: 4
+      pin_memory: true
